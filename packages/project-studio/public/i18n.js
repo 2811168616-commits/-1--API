@@ -14,7 +14,7 @@
  * Strings missing in the active locale fall back to en, then the key.
  */
 
-export const DEFAULT_LOCALE = 'en';
+export const DEFAULT_LOCALE = 'zh';
 export const AVAILABLE_LOCALES = ['en', 'zh'];
 
 const DICT = {
